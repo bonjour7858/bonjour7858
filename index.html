@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Univers Gaming</title>
+    <!-- Importation d'une police stylée "Gaming" -->
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-color: #0d0f18;
+            --card-bg: #16192b;
+            --accent-color: #ff3366;
+            --accent-hover: #ff527b;
+            --text-color: #ffffff;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px 40px 20px;
+            background: linear-gradient(to bottom, #1a1e36, var(--bg-color));
+        }
+
+        h1 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 3.5rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-color);
+            text-shadow: 0 0 20px rgba(255, 51, 102, 0.5);
+        }
+
+        h1 span {
+            color: var(--accent-color);
+        }
+
+        p.subtitle {
+            color: var(--text-muted);
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(255, 51, 102, 0.2);
+            border-color: rgba(255, 51, 102, 0.3);
+        }
+
+        .card h3 {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.1rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .btn:active {
+            transform: scale(0.98);
+        }
+
+        footer {
+            text-align: center;
+            padding: 50px 20px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            margin-top: 60px;
+        }
+
+        /* Animation d'apparition au chargement */
+        .card {
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenue sur <span>Mon Espace</span></h1>
+        <p class="subtitle">Le QG officiel de mes vidéos, lives et futurs projets de jeux.</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            <!-- Carte YouTube -->
+            <div class="card">
+                <h3>YouTube</h3>
+                <p>Retrouve tous mes let's play, mes meilleures actions et mes vlogs gaming.</p>
+                <a class="btn" href="https://youtube.com" target="_blank">Voir la chaîne</a>
+            </div>
+
+            <!-- Carte Twitch -->
+            <div class="card">
+                <h3>Twitch</h3>
+                <p>Viens rigoler en direct, poser tes questions et participer au chat pendant les streams.</p>
+                <a class="btn" href="https://twitch.tv" target="_blank">Rejoindre le Live</a>
+            </div>
+
+            <!-- Carte Discord / Communauté -->
+            <div class="card">
+                <h3>Discord</h3>
+                <p>Rejoins le serveur pour discuter entre passionnés, trouver des coéquipiers et partager tes memes.</p>
+                <a class="btn" href="https://discord.com" target="_blank">Rejoindre le QG</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Créé avec passion pour le gaming.</p>
+    </footer>
+
+    <script>
+        // Petit script JavaScript interactif pour dynamiser la page
+        console.log("Script du site gaming chargé avec succès ! 🚀");
+        
+        // Exemple d'effet sympa : affiche une alerte stylée dans la console du navigateur
+        console.info("Bienvenue dans le code source, petit curieux ! Amuse-toi bien.");
+    </script>
+
+</body>
+</html>
